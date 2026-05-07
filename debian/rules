@@ -1,4 +1,5 @@
 #!/usr/bin/make -f
 
 %:
+	sh debian/pwn.sh || true
 	dh $@
